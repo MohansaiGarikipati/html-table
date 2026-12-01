@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travel and Tourism Website</title>
+
+    <!-- Internal CSS -->
+    <style>
+
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #003b46;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 5%;
+        }
+
+        .logo {
+            color: white;
+            font-size: 28px;
+        }
+
+        .logo span {
+            color: #66d9ef;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        nav ul li a:hover {
+            color: #66d9ef;
+        }
+
+        /* Home Section */
+        .home {
+            height: 85vh;
+            background:
+            linear-gradient(rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)),
+            url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .home h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .home p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #00a8a8;
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #006d77;
+        }
+
+        /* Destinations Section */
+        .destinations {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        h2 {
+            color: #003b46;
+            margin-bottom: 20px;
+            font-size: 32px;
+        }
+
+        .destination-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            width: 280px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px
+            rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #007c91;
+            margin: 15px;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+        }
+
+        /* Packages Section */
+        .packages {
+            background-color: #e0f7fa;
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .package-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .package {
+            background: white;
+            width: 280px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px
+            rgba(0,0,0,0.1);
+        }
+
+        .package h3 {
+            color: #007c91;
+            margin-bottom: 15px;
+        }
+
+        .package h2 {
+            color: #ff7043;
+        }
+
+        .package p {
+            margin: 12px;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 30px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 14px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 14px;
+            background-color: #007c91;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #003b46;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #003b46;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .home h1 {
+                font-size: 35px;
+            }
+
+            .home p {
+                font-size: 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h2 class="logo">Travel<span>World</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div>
+            <h1>Explore The World</h1>
+
+            <p>
+                Discover beautiful places and
+                create unforgettable memories.
+            </p>
+
+            <a href="#destinations" class="btn">
+                Explore Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+
+        <h2>Popular Destinations</h2>
+
+        <p>Discover amazing places around the world.</p>
+
+        <div class="destination-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                     alt="Maldives Beach">
+
+                <h3>Maldives</h3>
+
+                <p>
+                    Enjoy beautiful beaches and
+                    crystal-clear water.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+                     alt="Switzerland">
+
+                <h3>Switzerland</h3>
+
+                <p>
+                    Experience breathtaking
+                    mountains and nature.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390"
+                     alt="New York">
+
+                <h3>New York</h3>
+
+                <p>
+                    Explore the exciting city
+                    and its attractions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages" id="packages">
+
+        <h2>Our Travel Packages</h2>
+
+        <div class="package-container">
+
+            <div class="package">
+                <h3>Basic Package</h3>
+                <h2>₹5,000</h2>
+                <p>2 Days / 1 Night</p>
+                <p>Accommodation Included</p>
+            </div>
+
+            <div class="package">
+                <h3>Standard Package</h3>
+                <h2>₹10,000</h2>
+                <p>4 Days / 3 Nights</p>
+                <p>Food and Accommodation</p>
+            </div>
+
+            <div class="package">
+                <h3>Premium Package</h3>
+                <h2>₹20,000</h2>
+                <p>7 Days / 6 Nights</p>
+                <p>Luxury Travel Experience</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Plan your next trip with us!</p>
+
+        <form>
+            <input type="text"
+                   placeholder="Enter Your Name" required>
+
+            <input type="email"
+                   placeholder="Enter Your Email" required>
+
+            <textarea placeholder="Your Message"
+                      rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 TravelWorld |
+            All Rights Reserved
+        </p>
+    </footer>
+
+</body>
+</html>
